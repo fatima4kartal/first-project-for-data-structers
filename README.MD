@@ -33,7 +33,10 @@ How to run code:
 
 g++ infix_to_postfix.cpp -o infix_to_postfix
 
-./infix_to_postfix 
+in linux: ./infix_to_postfix 
+
+in windows: infix_to_postfix.exe
+
 
 S*O+(B-E/N)
 
