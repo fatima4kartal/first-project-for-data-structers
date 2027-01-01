@@ -27,3 +27,11 @@ S*O+(B-E/N)
 
 خروجی نمونه:
 SO*BEN/-+
+
+
+How to run code:
+
+g++ infix_to_postfix.cpp -o infix_to_postfix
+./infix_to_postfix 
+S*O+(B-E/N)
+SO*BEN/-+
